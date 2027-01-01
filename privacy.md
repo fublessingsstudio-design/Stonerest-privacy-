@@ -1,6 +1,6 @@
 # Privacy Policy for Stonerest
 
-**Effective Date:** December 28, 2026  
+**Effective Date:** January 1, 2027  
 **App Name:** Stonerest  
 **Package Name:** `com.aystudio.stonerest`  
 **Developer:** Aystudio  
@@ -15,7 +15,7 @@ Stonerest is a 100% offline balance physics puzzle game designed for players of 
 - **No Ads or Third-Party SDKs:** This application contains no third-party advertising networks, analytics trackers, or external data-collection SDKs.
 
 ## 3. Local Storage & Optional Profile Photo
-- **Game Progress:** Your unlocked levels, stars, scores, coins, daily puzzle streaks, unlocked themes, and audio preferences are stored strictly locally on your device using Android's internal storage.
+- **Game Progress:** Your unlocked levels, stars, scores, coins, daily puzzle streaks, unlocked themes, and audio preferences are stored on your device. If Android backup is turned on, your device may include this data in your own Google account backup. We have no access to it.
 - **Optional Avatar Photo:** If you choose to set a custom profile avatar photo from your device's gallery, that photo is saved exclusively inside the app's private on-device storage directory and is explicitly excluded from Android cloud backups and device transfers. It never leaves your device and is never accessed by us or any third party. You can remove it or delete all local app data at any time by clearing the app's storage or uninstalling Stonerest.
 
 ## 4. Children's Privacy
